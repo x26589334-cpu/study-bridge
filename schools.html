@@ -34,6 +34,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css?v=20261001a">
+<link rel="stylesheet" href="/assets/school-page.css?v=20261217">
 </head>
 <body>
 
@@ -84,61 +85,15 @@
   </div>
 </div>
 
-<section class="section-alt">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow-line">HIGH SCHOOLS</div>
-      <h2>고등학교</h2>
-    </div>
-    <div class="region-grid">
-      <div class="region-grid-item"><a href="/#apply">경주고(경주시)</a><button type="button" class="school-info-btn" aria-label="경주고 정보 보기" onclick="openSchoolInfo(this)" data-name="경주고">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">문화고(경주시)</a><button type="button" class="school-info-btn" aria-label="문화고 정보 보기" onclick="openSchoolInfo(this)" data-name="문화고" data-address="경북 경주시 충현로 98" data-phone="054-742-2544">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">신라고(경주시)</a><button type="button" class="school-info-btn" aria-label="신라고 정보 보기" onclick="openSchoolInfo(this)" data-name="신라고" data-address="경북 경주시 태종로 526" data-phone="054-772-3218">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">경주여고(경주시)</a><button type="button" class="school-info-btn" aria-label="경주여고 정보 보기" onclick="openSchoolInfo(this)" data-name="경주여고" data-address="경북 경주시 금성로 437" data-phone="054-743-3841">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">계림고(경주시)</a><button type="button" class="school-info-btn" aria-label="계림고 정보 보기" onclick="openSchoolInfo(this)" data-name="계림고" data-address="경북 경주시 용담로 122" data-phone="054-742-3398">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">근화여고(경주시)</a><button type="button" class="school-info-btn" aria-label="근화여고 정보 보기" onclick="openSchoolInfo(this)" data-name="근화여고" data-address="경북 경주시 승삼2길 55" data-phone="070-4708-0100">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">경주정보고(경주시)</a><button type="button" class="school-info-btn" aria-label="경주정보고 정보 보기" onclick="openSchoolInfo(this)" data-name="경주정보고" data-address="경북 경주시 충효7길 19" data-phone="054-742-8965">ⓘ</button></div>
-    </div>
-  </div>
-</section>
+<!--학교목록-->
+<div class="wrap" id="local-schools">
+<section class="kj-dir"><h2>고등학교</h2><div class="kj-grp"><h3>충효동</h3><div class="kj-chips"><a href="/schools/경주정보고과외.html">경주정보고</a><a href="/schools/문화고과외.html">문화고</a><a href="/schools/신라고과외.html">신라고</a></div></div><div class="kj-grp"><h3>안강읍</h3><div class="kj-chips"><a href="/schools/경북모빌리티고과외.html">경북모빌리티고</a><a href="/schools/경주예일고과외.html">경주예일고</a></div></div><div class="kj-grp"><h3>감포읍</h3><div class="kj-chips"><a href="/schools/한국국제통상마이스터고과외.html">한국국제통상마이스터고</a></div></div><div class="kj-grp"><h3>건천읍</h3><div class="kj-chips"><a href="/schools/무산고과외.html">무산고</a></div></div><div class="kj-grp"><h3>경주시</h3><div class="kj-chips"><a href="/schools/한국반도체마이스터고과외.html">한국반도체마이스터고</a></div></div><div class="kj-grp"><h3>내남면</h3><div class="kj-chips"><a href="/schools/삼성생활예고과외.html">삼성생활예고</a></div></div><div class="kj-grp"><h3>문무대왕면</h3><div class="kj-chips"><a href="/schools/경주화랑고과외.html">경주화랑고</a></div></div><div class="kj-grp"><h3>성건동</h3><div class="kj-chips"><a href="/schools/경주여고과외.html">경주여고</a></div></div><div class="kj-grp"><h3>시래동</h3><div class="kj-chips"><a href="/schools/경주여자정보고과외.html">경주여자정보고</a></div></div><div class="kj-grp"><h3>외동읍</h3><div class="kj-chips"><a href="/schools/효청보건고과외.html">효청보건고</a></div></div><div class="kj-grp"><h3>용강동</h3><div class="kj-chips"><a href="/schools/근화여고과외.html">근화여고</a></div></div><div class="kj-grp"><h3>인왕동</h3><div class="kj-chips"><a href="/schools/선덕여고과외.html">선덕여고</a></div></div><div class="kj-grp"><h3>천북면</h3><div class="kj-chips"><a href="/schools/신라공고과외.html">신라공고</a></div></div><div class="kj-grp"><h3>현곡면</h3><div class="kj-chips"><a href="/schools/경주디자인고과외.html">경주디자인고</a></div></div><div class="kj-grp"><h3>황성동</h3><div class="kj-chips"><a href="/schools/계림고과외.html">계림고</a></div></div><div class="kj-grp"><h3>황오동</h3><div class="kj-chips"><a href="/schools/경주고과외.html">경주고</a></div></div></section>
+<section class="kj-dir"><h2>중학교</h2><div class="kj-grp"><h3>황성동</h3><div class="kj-chips"><a href="/schools/계림중과외.html">계림중</a><a href="/schools/서라벌여중과외.html">서라벌여중</a><a href="/schools/신라중과외.html">신라중</a></div></div><div class="kj-grp"><h3>안강읍</h3><div class="kj-chips"><a href="/schools/안강여중과외.html">안강여중</a><a href="/schools/안강중과외.html">안강중</a></div></div><div class="kj-grp"><h3>충효동</h3><div class="kj-chips"><a href="/schools/문화중과외.html">문화중</a><a href="/schools/월성중과외.html">월성중</a></div></div><div class="kj-grp"><h3>감포읍</h3><div class="kj-chips"><a href="/schools/감포중과외.html">감포중</a></div></div><div class="kj-grp"><h3>건천읍</h3><div class="kj-chips"><a href="/schools/무산중과외.html">무산중</a></div></div><div class="kj-grp"><h3>문무대왕면</h3><div class="kj-chips"><a href="/schools/양북중과외.html">양북중</a></div></div><div class="kj-grp"><h3>산내면</h3><div class="kj-chips"><a href="/schools/산내중과외.html">산내중</a></div></div><div class="kj-grp"><h3>서면</h3><div class="kj-chips"><a href="/schools/아화중과외.html">아화중</a></div></div><div class="kj-grp"><h3>서악동</h3><div class="kj-chips"><a href="/schools/경주여중과외.html">경주여중</a></div></div><div class="kj-grp"><h3>시래동</h3><div class="kj-chips"><a href="/schools/불국중과외.html">불국중</a></div></div><div class="kj-grp"><h3>양남면</h3><div class="kj-chips"><a href="/schools/양남중과외.html">양남중</a></div></div><div class="kj-grp"><h3>외동읍</h3><div class="kj-chips"><a href="/schools/외동중과외.html">외동중</a></div></div><div class="kj-grp"><h3>용강동</h3><div class="kj-chips"><a href="/schools/근화여중과외.html">근화여중</a></div></div><div class="kj-grp"><h3>인왕동</h3><div class="kj-chips"><a href="/schools/선덕여중과외.html">선덕여중</a></div></div><div class="kj-grp"><h3>현곡면</h3><div class="kj-chips"><a href="/schools/화랑중과외.html">화랑중</a></div></div><div class="kj-grp"><h3>황오동</h3><div class="kj-chips"><a href="/schools/경주중과외.html">경주중</a></div></div></section>
+<section class="kj-dir"><h2>초등학교</h2><div class="kj-grp"><h3>외동읍</h3><div class="kj-chips"><a href="/schools/괘릉초과외.html">괘릉초</a><a href="/schools/모화초과외.html">모화초</a><a href="/schools/석계초과외.html">석계초</a><a href="/schools/연안초과외.html">연안초</a><a href="/schools/영지초과외.html">영지초</a><a href="/schools/입실초과외.html">입실초</a></div></div><div class="kj-grp"><h3>안강읍</h3><div class="kj-chips"><a href="/schools/사방초과외.html">사방초</a><a href="/schools/산대초과외.html">산대초</a><a href="/schools/안강제일초과외.html">안강제일초</a><a href="/schools/안강초과외.html">안강초</a><a href="/schools/옥산초과외.html">옥산초</a></div></div><div class="kj-grp"><h3>건천읍</h3><div class="kj-chips"><a href="/schools/건천초과외.html">건천초</a><a href="/schools/모량초과외.html">모량초</a><a href="/schools/천포초과외.html">천포초</a><a href="/schools/화천초과외.html">화천초</a></div></div><div class="kj-grp"><h3>용강동</h3><div class="kj-chips"><a href="/schools/용강초과외.html">용강초</a><a href="/schools/황남초과외.html">황남초</a><a href="/schools/황성초과외.html">황성초</a></div></div><div class="kj-grp"><h3>현곡면</h3><div class="kj-chips"><a href="/schools/금장초과외.html">금장초</a><a href="/schools/나원초과외.html">나원초</a><a href="/schools/현곡초과외.html">현곡초</a></div></div><div class="kj-grp"><h3>강동면</h3><div class="kj-chips"><a href="/schools/강동초과외.html">강동초</a><a href="/schools/양동초과외.html">양동초</a></div></div><div class="kj-grp"><h3>양남면</h3><div class="kj-chips"><a href="/schools/나산초과외.html">나산초</a><a href="/schools/양남초과외.html">양남초</a></div></div><div class="kj-grp"><h3>천북면</h3><div class="kj-chips"><a href="/schools/모아초과외.html">모아초</a><a href="/schools/천북초과외.html">천북초</a></div></div><div class="kj-grp"><h3>황성동</h3><div class="kj-chips"><a href="/schools/용황초과외.html">용황초</a><a href="/schools/유림초과외.html">유림초</a></div></div><div class="kj-grp"><h3>감포읍</h3><div class="kj-chips"><a href="/schools/감포초과외.html">감포초</a></div></div><div class="kj-grp"><h3>구정동</h3><div class="kj-chips"><a href="/schools/불국사초과외.html">불국사초</a></div></div><div class="kj-grp"><h3>구황동</h3><div class="kj-chips"><a href="/schools/화랑초과외.html">화랑초</a></div></div><div class="kj-grp"><h3>내남면</h3><div class="kj-chips"><a href="/schools/내남초과외.html">내남초</a></div></div><div class="kj-grp"><h3>노서동</h3><div class="kj-chips"><a href="/schools/월성초과외.html">월성초</a></div></div><div class="kj-grp"><h3>동방동</h3><div class="kj-chips"><a href="/schools/동방초과외.html">동방초</a></div></div><div class="kj-grp"><h3>동천동</h3><div class="kj-chips"><a href="/schools/동천초과외.html">동천초</a></div></div><div class="kj-grp"><h3>문무대왕면</h3><div class="kj-chips"><a href="/schools/양북초과외.html">양북초</a></div></div><div class="kj-grp"><h3>북부동</h3><div class="kj-chips"><a href="/schools/계림초과외.html">계림초</a></div></div><div class="kj-grp"><h3>사정동</h3><div class="kj-chips"><a href="/schools/신라초과외.html">신라초</a></div></div><div class="kj-grp"><h3>산내면</h3><div class="kj-chips"><a href="/schools/의곡초과외.html">의곡초</a></div></div><div class="kj-grp"><h3>서면</h3><div class="kj-chips"><a href="/schools/아화초과외.html">아화초</a></div></div><div class="kj-grp"><h3>성건동</h3><div class="kj-chips"><a href="/schools/흥무초과외.html">흥무초</a></div></div><div class="kj-grp"><h3>천군동</h3><div class="kj-chips"><a href="/schools/서라벌초과외.html">서라벌초</a></div></div><div class="kj-grp"><h3>충효동</h3><div class="kj-chips"><a href="/schools/경주초과외.html">경주초</a></div></div></section>
+</div>
+<!--/학교목록-->
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow-line">MIDDLE SCHOOLS</div>
-      <h2>중학교</h2>
-    </div>
-    <div class="region-grid">
-      <div class="region-grid-item"><a href="/#apply">경주중(경주시)</a><button type="button" class="school-info-btn" aria-label="경주중 정보 보기" onclick="openSchoolInfo(this)" data-name="경주중" data-address="경상북도 경주시 원효로 231" data-phone="054-777-0302">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">계림중(경주시)</a><button type="button" class="school-info-btn" aria-label="계림중 정보 보기" onclick="openSchoolInfo(this)" data-name="계림중" data-address="경북 경주시 용담로 68" data-phone="054-742-9061">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">경주여중(경주시)</a><button type="button" class="school-info-btn" aria-label="경주여중 정보 보기" onclick="openSchoolInfo(this)" data-name="경주여중" data-address="경북 경주시 태종로 613-12" data-phone="054-743-0410">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">신라중(경주시)</a><button type="button" class="school-info-btn" aria-label="신라중 정보 보기" onclick="openSchoolInfo(this)" data-name="신라중" data-address="경북 경주시 알천북로 143" data-phone="054-742-9080">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">불국중(경주시)</a><button type="button" class="school-info-btn" aria-label="불국중 정보 보기" onclick="openSchoolInfo(this)" data-name="불국중" data-address="경북 경주시 구매2길 35-12" data-phone="054-746-1758">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">문화중(경주시)</a><button type="button" class="school-info-btn" aria-label="문화중 정보 보기" onclick="openSchoolInfo(this)" data-name="문화중" data-address="경북 경주시 충현로 98" data-phone="070-7113-7271">ⓘ</button></div>
-    </div>
-  </div>
-</section>
-
-<section class="section-alt">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow-line">ELEMENTARY SCHOOLS</div>
-      <h2>초등학교</h2>
-    </div>
-    <div class="region-grid">
-      <div class="region-grid-item"><a href="/#apply">경주초(경주시)</a><button type="button" class="school-info-btn" aria-label="경주초 정보 보기" onclick="openSchoolInfo(this)" data-name="경주초" data-address="경상북도 경주시 충효2길 20" data-phone="054-772-2456">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">계림초(경주시)</a><button type="button" class="school-info-btn" aria-label="계림초 정보 보기" onclick="openSchoolInfo(this)" data-name="계림초" data-address="경북 경주시 동문로43번길 16" data-phone="054-745-3013">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">동천초(경주시)</a><button type="button" class="school-info-btn" aria-label="동천초 정보 보기" onclick="openSchoolInfo(this)" data-name="동천초" data-address="경북 경주시 알천북로249번길 20" data-phone="054-746-0532">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">금장초(경주시)</a><button type="button" class="school-info-btn" aria-label="금장초 정보 보기" onclick="openSchoolInfo(this)" data-name="금장초" data-address="경북 경주시 현곡면 등나무길 18-6" data-phone="054-745-9671">ⓘ</button></div>
-      <div class="region-grid-item"><a href="/#apply">나원초(경주시)</a><button type="button" class="school-info-btn" aria-label="나원초 정보 보기" onclick="openSchoolInfo(this)" data-name="나원초" data-address="경북 경주시 현곡면 안현로 20" data-phone="054-775-2050">ⓘ</button></div>
-    </div>
-    <p style="text-align:center; margin-top:20px; font-size:14px; color:var(--slate,#555);">목록에 없는 학교도 문의해주시면 학교별 내신 특성을 확인해 안내해드립니다.</p>
-    <p style="text-align:center; margin-top:10px; font-size:14px; color:var(--slate,#555);">자녀가 다니는(또는 지원할) 고등학교 정보를 직접 찾아보고 싶으시다면 <a href="https://edu.naver.com/school-search?level=high" target="_blank" rel="noopener" style="text-decoration:underline;">네이버 학교 검색</a>을 참고하실 수 있습니다.</p>
-    <p style="text-align:center; margin-top:8px; font-size:14px; color:var(--slate,#555);">학사일정·급식 등 더 다양한 학교 공공데이터는 교육부 <a href="https://open.neis.go.kr/portal/mainPage.do" target="_blank" rel="noopener" style="text-decoration:underline;">나이스(NEIS) 교육정보 개방포털</a>에서도 확인하실 수 있습니다.</p>
-  </div>
-</section>
-
-<section class="cta-section" id="apply-cta">
+ction class="cta-section" id="apply-cta">
   <div class="wrap" style="max-width:640px;">
     <h2>우리 아이 학교에 맞는 상담,<br>무료로 받아보세요</h2>
     <p>상담과 학습 진단은 무료이며, 등록을 강요하지 않습니다.</p>

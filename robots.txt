@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://study-bridge.co.kr/sitemap.xml
+Sitemap: https://study-bridge.co.kr/sitemap-schools.xml
